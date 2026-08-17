@@ -1,0 +1,9 @@
+body { background:#f5f7fb; }
+.login-bg { background: linear-gradient(135deg,#0d6efd,#212529); }
+.card { border-radius: 16px; }
+.stat-card { border:0; border-left:4px solid #0d6efd; }
+.table thead th { white-space:nowrap; }
+.sidebar-card { min-height:100%; }
+.book-cover { width:58px;height:78px;object-fit:cover;border-radius:5px; }
+.kpi { font-size:1.8rem;font-weight:700; }
+footer { background:#fff; }

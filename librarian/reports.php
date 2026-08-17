@@ -1,0 +1,3 @@
+<?php
+$title='Reports';require_once __DIR__.'/../config/config.php';require_role('librarian');
+$data=$pdo->query("SELECT DATE(issue_date) day,COUNT(*) total FROM loans GROUP BY DATE(issue_date) ORDER BY day DESC LIMIT 30")->fetchAll();$over=$pdo->query("SELECT COUNT(*) FROM loans WHERE returned_at IS NULL AND due_date<CURDATE()")->fetchColumn();include __DIR__.'/../includes/header.php';?><h2>Librarian Reports</h2><div class="alert alert-warning">Current overdue loans: <strong><?=$over?></strong></div><div class="card shadow-sm"><table class="table"><tr><th>Date</th><th>Loans issued</th></tr><?php foreach($data as $d):?><tr><td><?=e($d['day'])?></td><td><?=$d['total']?></td></tr><?php endforeach;?></table></div><?php include __DIR__.'/../includes/footer.php';?>
