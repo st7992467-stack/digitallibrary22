@@ -1,0 +1,23 @@
+# Environment/config files
+.env
+
+# XAMPP/local files
+xampp/
+htdocs/
+
+# Database dumps containing sensitive/local data
+*.sql
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
